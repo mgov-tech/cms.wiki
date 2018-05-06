@@ -5,7 +5,7 @@
 * Pode **criar|alterar** clientes 
 * Pode **criar|atualizar** projetos 
 * Pode **clonar** projetos  
-* Definie quais projetos podem ser acessados pelo `Produtor de Conteúdos` e pelo `Revisor`
+* Define quais projetos podem ser acessados pelo `Produtor de Conteúdos` e pelo `Revisor`
 
 ### Produtor de Conteúdos
 
