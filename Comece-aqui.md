@@ -7,8 +7,8 @@ Este software será peça fundamental no primeiro sistema do mundo de inteligên
 
 ## Roadmap
 
-- Fase I: Desenvolvimento do sistema base para inserção, atualização, revisão e catalogação das mensagens
-- Fase II: Desenvolvimento da API para disponibilzação dos conteúdos de modo programatico, com outros sistemas
+- **Fase I**: Desenvolvimento do sistema base para inserção, atualização, revisão e catalogação das mensagens
+- **Fase II**: Desenvolvimento da API para disponibilzação dos conteúdos de modo programatico, com outros sistemas
 
 ## Como executar
 
@@ -32,7 +32,7 @@ Acompanhamento via [issues](https://github.com/mgov-tech/cms/issues) no Github
 
 # Contato  
 
-Escreva para tmaluta@mgovbrasil.com.br(ou telegram [@tiagomaluta](http://t.me/tiagomaluta))
+Escreva para tmaluta@mgovbrasil.com.br (ou telegram [@tiagomaluta](http://t.me/tiagomaluta))
 
 # Licença 
 
