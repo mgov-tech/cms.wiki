@@ -3,7 +3,7 @@ O **CMS** é um sistema de gestão de conteúdos, simples, especializado em mens
 
 ## Objetivo
 
-Este software será peça fundamental no primeiro sistema do mundo de inteligência artificial para mudança de comportamento voltada para impacto social. Ele assegurará que os conteúdos (e suas variações) estarão disponíveis, quando requisitado pelo algoritmo, para serem entregues aos usuários. 
+Este software será peça fundamental no primeiro sistema do mundo de inteligência artificial para mudança de comportamento voltada para impacto social. Ele assegurará que todos os conteúdos (e suas variações) estarão disponíveis, quando requisitado pelo algoritmo de inteligência artificial, para ser entregue aos usuário. 
 
 ## Roadmap
 
