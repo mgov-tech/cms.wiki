@@ -8,7 +8,7 @@ Este software será peça fundamental no primeiro sistema do mundo de inteligên
 ## Roadmap
 
 - **Fase I**: Desenvolvimento do sistema base para inserção, atualização, revisão e catalogação das mensagens
-- **Fase II**: Desenvolvimento da API para disponibilzação dos conteúdos de modo programatico, com outros sistemas
+- **Fase II**: Desenvolvimento da API para disponibilzação dos conteúdos de modo programático, com outros sistemas
 
 ## Como executar
 
@@ -16,6 +16,9 @@ Este software será peça fundamental no primeiro sistema do mundo de inteligên
 git clone https://github.com/mgov-tech/cms.git
 cd cms
 ```
+
+Aí basta seguir os passos para [executar um projeto](https://docs.djangoproject.com/pt-br/2.0/intro/tutorial01/#the-development-server) no Django.
+
 ## TODO
 
 Acompanhamento via [issues](https://github.com/mgov-tech/cms/issues) no Github
@@ -28,9 +31,9 @@ Acompanhamento via [issues](https://github.com/mgov-tech/cms/issues) no Github
 
 **Front-end**
   - HTML + [Django Template Language](https://docs.djangoproject.com/en/2.0/topics/templates/#the-django-template-language)
-  - CSS + Bootstrap
+  - Bootstrap
 
-# Contato  
+# Contato ou qualquer dúvida
 
 Escreva para tmaluta@mgovbrasil.com.br (ou telegram [@tiagomaluta](http://t.me/tiagomaluta))
 
